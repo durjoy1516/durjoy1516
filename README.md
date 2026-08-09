@@ -1,3 +1,5 @@
+# Hi there 👋
+
 # I'm Durjoy 👨‍💻
 
 ### Web Developer | Full-Stack Enthusiast 🚀
@@ -19,6 +21,21 @@ gradually exploring the backend side of web development.
 - React
 - Next.js
 - Tailwind CSS
+
+
+### Backend & Database
+- Node.js
+- Express.js
+- MongoDB
+- Firebase
+
+
+### Concepts
+- REST API
+- Authentication
+- CRUD Operations
+- API Integration
+
 
 ### Tools
 - Git
@@ -69,7 +86,7 @@ building real-world projects, and solving problems through code.
 https://porfolio-of-durjoy.vercel.app/
 
 💻 **GitHub:**  
-https://github.com/YOUR_USERNAME
+https://github.com/durjoy1516
 
 ---
 
